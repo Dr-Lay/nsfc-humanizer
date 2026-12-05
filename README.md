@@ -32,7 +32,7 @@ nsfc-humanizer/
 Copy this folder into `~/.gemini/config/skills/nsfc-humanizer/`:
 
 ```bash
-git clone <your-repo-url> ~/.gemini/config/skills/nsfc-humanizer
+git clone https://github.com/Dr-Lay/nsfc-humanizer.git ~/.gemini/config/skills/nsfc-humanizer
 ```
 
 ### Claude Code / Cursor / Codex
